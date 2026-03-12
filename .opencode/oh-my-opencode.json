@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+    "google_auth": false,
+    "agents": {
+      "sisyphus": { "model": "tokenpony/glm-5" },
+      "sisyphus-junior": { "model": "tokenpony/glm-5" },
+      "metis": { "model": "tokenpony/glm-5" },
+      "oracle": {
+        "model": "tokenpony/glm-5"
+      },
+      "atlas": { "model": "tokenpony/glm-5" },
+      "frontend-ui-ux-engineer": {
+        "model": "tokenpony/glm-5"
+        },
+      "explore": { "model": "tokenpony/glm-5" },
+      "librarian": { "model": "tokenpony/glm-5" },
+      "hephaestus": { "model": "tokenpony/glm-5" },
+      "ultrabrain": { "model": "tokenpony/glm-5" },
+      "prometheus": { "model": "tokenpony/glm-5" },
+      "websearch":{ "model": "tokenpony/glm-5" }
+       },
+    "sisyphus_agent": {
+      "disabled": false
+    },
+    "background_task": {
+      "defaultConcurrency": 5
+    },
+  "tmux": {
+    "enabled": true,
+    "layout": "main-vertical",
+    "main_pane_size": 60,
+    "main_pane_min_width": 120,
+    "agent_pane_min_width": 40
+  }
+}
+  

@@ -1,0 +1,19 @@
+# OpenKAAS Eval Configuration
+# Only [eval] section is needed - all other settings fall back to openkaas SDK
+# (openkaas.toml in CWD or package default)
+
+[eval]
+# Judge/Analyzer model settings (falls back to openkaas SDK's [llm] for api_key/base_url)
+judge_model = "glm-5"
+analyzer_model = "glm-5"
+
+# Optional: Override LLM connection for eval (if different from openkaas SDK)
+# llm_api_key = "OPENKAAS_API_KEY"
+# llm_base_url = "http://101.126.10.30:53000/v1"
+
+# Eval runtime settings
+default_kb_id = "default"
+max_concurrent = 5
+explore_depth = 2
+judge_timeout = 60
+analyzer_timeout = 60
